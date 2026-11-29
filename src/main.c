@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <math.h>
+#include "conversion.h"
 
 int main(void)
 {
@@ -11,6 +12,7 @@ int main(void)
         return 1;
     }
 
-    printf("Temperature : %.2f C\n", celsius);
+    printf("Temperature : %.2f C = %.2f F\n", celsius,
+           celsius_vers_fahrenheit(celsius));
     return 0;
 }
